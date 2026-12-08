@@ -10,4 +10,4 @@
 🕊️🍷 </div>
 
 
-<div align="center">happy holidays!<br><img src="https://i.imgur.com/js47z8f.png"></div>
+<div align="center">happy holidays!<br><img src="https://i.imgur.com/stqKwPh.png"></div>
